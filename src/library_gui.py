@@ -5,6 +5,8 @@ import os
 import logging
 import uuid
 
+import utils.transport
+import utils.session
 # Set up logging
 logging.basicConfig(filename='library_gui.log', level=logging.DEBUG, 
                     format='%(asctime)s - %(levelname)s - %(message)s')
